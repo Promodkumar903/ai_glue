@@ -1,5 +1,17 @@
+
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/gpsn",
+      "destination": "https://gpsn-origin.aiglueagent.com/"
+    },
+    {
+      "source": "/gpsn/:path*",
+      "destination": "https://gpsn-origin.aiglueagent.com/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }
